@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --font-playfair: "Playfair Display", serif;
+  --color-vip-orange: #F5A623;
+  --color-vip-dark: #1A0E07;
+  --color-vip-overlay: rgba(20, 10, 4, 0.52);
+}
